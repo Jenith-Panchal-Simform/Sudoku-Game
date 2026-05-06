@@ -1,0 +1,64 @@
+h1 {
+    text-align: center;
+}
+hr {
+    width: 500px;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#grid {
+    width: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#numbers-container {
+    height: 50px;
+    width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.number {
+    height: 45px;
+    width: 50px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+.tile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    height: 50px;
+    width: 50px;
+    border: 1px solid gray;
+}
+
+.num-selected {
+    background-color: gray;
+}
+.puzzle-tile {
+    background-color: azure;
+}
+#errors {
+    font-size: 20px;
+    color: red;
+}
+#reset {
+    background-color: blanchedalmond;
+    border: none;
+    height: 30px;
+    width: 60px;
+    font-weight: bold;
+    cursor: pointer;
+}
