@@ -89,6 +89,14 @@ function setBoxesInGrid() {
             //let <div id="row-col"> number</div>
             let div = document.createElement("div");
             let id = i.toString() + "-" + j.toString();
+            if(i==3 || i==6)
+            {
+                div.classList.add("bottom-border")
+            }
+            if (j==3 || j==6)
+            {
+                div.classList.add("right-border")
+            }
             let val = puzzle[i - 1][j - 1];
             if (val !== "-") {
                 div.innerText = puzzle[i - 1][j - 1];
